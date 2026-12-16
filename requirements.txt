@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+tokenizers
+scikit-learn
+gensim
+nltk
+pymorphy3
+pandas
+matplotlib
+python-docx
+python-pptx
+sentencepiece
