@@ -10,9 +10,6 @@
 ![Colab](https://img.shields.io/badge/Google_Colab-T4_GPU-F9AB00?logo=googlecolab&logoColor=white)
 ![Best](https://img.shields.io/badge/RuBERT_macro--F1-0.951-2ea44f)
 ![Seed](https://img.shields.io/badge/seed-42-blue)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USER/REPO/blob/main/notebooks/01_full_pipeline.ipynb)
 
 </div>
 
@@ -135,28 +132,15 @@ RuBERT ошибся 20 раз из 408, и 4 из этих ошибок сове
 
 ---
 
-## 📈 Графики
-
-Создаются ноутбуком в `outputs/`.
-
-| Длины текстов | Coherence LDA |
-|:---:|:---:|
-| ![lengths](outputs/lengths.png) | ![coherence](outputs/coherence.png) |
-
-| Кривые BiLSTM | Матрица ошибок лучшей модели |
-|:---:|:---:|
-| ![lstm](outputs/lstm_curves.png) | ![confusion](outputs/confusion.png) |
-
----
-
 ## 🚀 Быстрый старт
 
-1. Нажмите **Open in Colab** вверху или откройте `notebooks/01_full_pipeline.ipynb` в Colab.
+1. Откройте `notebooks/01_full_pipeline.ipynb` в **Google Colab**.
 2. Включите GPU: `Runtime → Change runtime type → T4 GPU`.
-3. Выполните **Run all** (`seed = 42`). Ноутбук сам создаст папку `outputs/` с графиками, таблицами, `results.json`, `report.docx` и `presentation.pptx`, а в корне `conclusions.json`.
-4. Замените все «ЗАПОЛНИТЬ» в `conclusions.json` своими выводами и перезапустите последнюю ячейку.
-5. Проверьте `outputs/report.docx` (6–8 страниц) и `outputs/presentation.pptx` (10–15 минут).
-6. Готовые версии положите в `docs/`, ноутбук сохраните с выводами ячеек и добавьте всё в git.
+3. Выполните **Run all** (`seed = 42`).
+4. Скачайте папку `outputs/` и файл `conclusions.json`.
+5. Замените все «ЗАПОЛНИТЬ» в `conclusions.json` своими выводами и перезапустите последнюю ячейку.
+6. Проверьте `outputs/report.docx` (6–8 страниц) и `outputs/presentation.pptx` (10–15 минут).
+7. Сохраните ноутбук с выводами ячеек и добавьте его и `outputs/` в git.
 
 Для локального запуска:
 
@@ -175,15 +159,11 @@ jupyter notebook notebooks/01_full_pipeline.ipynb
 final-project-nlp/
 ├── notebooks/
 │   └── 01_full_pipeline.ipynb   # весь пайплайн от данных до отчёта
-├── outputs/                     # создаётся ноутбуком: графики, results.json,
-│                                # errors.csv, llm_*.csv, prompts.txt, отчёт и слайды
-├── docs/
-│   ├── report.docx              # итоговый отчёт
-│   ├── presentation.pptx        # итоговая презентация (14 слайдов)
-│   └── DEFENSE.md               # шпаргалка к защите
-├── conclusions.json             # выводы, подставляемые в отчёт и слайды
+├── report.docx                  # отчёт
+├── presentation.pptx            # презентация (14 слайдов)
+├── DEFENSE.md                   # шпаргалка к защите
+├── conclusions(1).json          # выводы, подставляемые в отчёт и слайды
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
@@ -210,25 +190,16 @@ final-project-nlp/
 
 ## 👥 Авторы
 
-Toreakhmet Salamat · Tokanov Erasil · Atabaev Tamirlan
-
-**Зоны работы в команде:**
-- данные, предобработка, BPE, TF-IDF, LDA;
-- BiLSTM и модули расширения;
-- RuBERT, LLM, сравнение моделей, отчёт.
-
----
-
-## 📄 Лицензии
-
-- Код проекта: [MIT](LICENSE).
-- Датасет [`textdetox/multilingual_toxicity_dataset`](https://huggingface.co/datasets/textdetox/multilingual_toxicity_dataset): **openrail++**, действуют условия этой лицензии.
-- Предобученные модели (RuBERT, XLM-R, Qwen2.5) распространяются по лицензиям их авторов.
+| | |
+|---|---|
+| **Toreakhmet Salamat** | |
+| **Tokanov Erasil** | |
+| **Atabaev Tamirlan** | |
 
 ---
 
 <div align="center">
 
 ⭐ Если проект был полезен, поставьте звезду!
-
+    Надеемся на хорошую оценку!)
 </div>
