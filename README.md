@@ -9,4 +9,8 @@
 
 
 
-Авторы: [Toreakhmet Salamat,Tokanov Erasil,Tamerlan]
+
+
+
+
+Авторы: [Toreakhmet Salamat,Tokanov Erasil, Atabaev Tamirlan]
